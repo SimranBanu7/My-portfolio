@@ -30,10 +30,10 @@ function Navbar() {
         <li><a href="#education" onClick={closeMenu}>Education</a></li>
         <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
       </ul>
-
+{/* 
       <a href="#contact" className="hire-btn">
         Hire Me
-      </a>
+      </a> */}
     </nav>
   );
 }
